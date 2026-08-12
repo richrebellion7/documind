@@ -36,6 +36,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# app data (local vector index + uploaded document metadata)
+/data
+
+# local Claude Code session settings (machine-specific, not for sharing)
+.claude/settings.local.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
