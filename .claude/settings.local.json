@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(git --version)",
+      "Bash(docker --version)",
+      "Bash(ollama -v)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(ollama list *)"
+    ]
+  }
+}
